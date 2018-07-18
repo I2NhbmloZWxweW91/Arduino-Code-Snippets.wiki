@@ -26,7 +26,6 @@ Then removed two useless possibilities which are 255 and 0.
 
 
 **Method II**
-![Method 2](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/replace.PNG)
 
 In previous method every combination is generated automatically. Instead of that we can create them manually. Do to this need to get all possibilities of 4 variables, which is 16(2^4). Then if we `replace("0","00").replace("1","11")` each binary value then we get what we need :) Then we can choose what to display randomly.
 
