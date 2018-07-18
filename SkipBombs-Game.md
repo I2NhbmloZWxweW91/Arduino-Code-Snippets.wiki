@@ -1,7 +1,4 @@
-In this Wiki page I will go through some interesting concepts (at least for me😄). This will help to understand, change or debug each program. 
-
-SkipBombs Game   
---------------
+In this Wiki page I will go through some interesting concepts (at least for me😄). This will help to understand, change or debug the game. 
 
 This game is operated by two main functions. One is for dropping bomb line from up to bottom and other is for moving the car. 
 
