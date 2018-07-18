@@ -10,9 +10,7 @@ I used [LedControl](https://playground.arduino.cc/Main/LedControl#MatrixControl)
 
 
 ### 1. Create bomb line
-
-
-
+<br><br>
 **Method I**
 
 ![Method 1](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/method1.PNG)
@@ -25,7 +23,7 @@ If we pass decimal 192 to `setRow` function instead of a binary value, we can se
 
 Then removed two useless possibilities which are 255 and 0. 
 
-
+<br><br>
 **Method II**
 
 ![Method 2](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/replace1.PNG)
