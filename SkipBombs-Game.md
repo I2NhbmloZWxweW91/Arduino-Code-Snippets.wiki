@@ -1,4 +1,4 @@
-In this Wiki page I will go through some interesting concepts (at least for me😄). This will help to understand, change or debug the game. 
+In this Wiki page I will go through some interesting (at least for me😄) concepts. This will help to understand, change or debug the game. 
 
 This game is operated by two main functions. One is for dropping bomb line from up to bottom and other is for moving the car. 
 
