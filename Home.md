@@ -7,7 +7,7 @@ This game is operated by two main functions. One is for dropping bomb line from 
 
 ### 0. Handling a 8x8 Matrix
 
- ![1 img](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/1.PNG)
+ ![1 img](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/intro.PNG)
 
 I used [LedControl](https://playground.arduino.cc/Main/LedControl#MatrixControl) library and used both `setLed()` and `setRow()` functions.
 
