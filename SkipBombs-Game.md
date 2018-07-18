@@ -36,5 +36,5 @@ In previous method every combination is generated automatically. Instead of that
 
 ![Method 2](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/replace1.PNG)
 
-
+There are pros and cons in both methods, somehow I think method II is better as it uses low variables than method I and easy to understand. Game still runs first method, feeling bored to update😜
 
