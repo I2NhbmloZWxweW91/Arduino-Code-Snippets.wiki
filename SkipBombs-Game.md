@@ -23,7 +23,7 @@ We can use `setRow(addr,row,value)` function to set LEDs in a row simply by pass
 
 
 If we pass decimal 192 to `setRow` function instead of a binary value, we can see first and second LEDs set to HIGH hence 192(base10) = 11000000(base2). (that means we can pass decimal values too). However we need to generate them randomly. I did it using 
-<br>
+<br><br>
 `decimal we need = random(0,2) * 192 + random(0,2) * 48 + random(0,2) * 12 + random(0,2) * 3`
 
 Then removed two useless possibilities which are 255 and 0. 
