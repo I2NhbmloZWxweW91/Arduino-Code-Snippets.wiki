@@ -13,6 +13,7 @@ I used [LedControl](https://playground.arduino.cc/Main/LedControl#MatrixControl)
 ### 1. Create bomb line
 
 <br>
+
 **Method I**
 
 ![Method 1](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/method1.PNG)
