@@ -16,9 +16,10 @@ I used [LedControl](https://playground.arduino.cc/Main/LedControl#MatrixControl)
 
 **Method I**
 
-![Method 1](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/method1.PNG)
 
 We can use `setRow(addr,row,value)` function to set LEDs in a row simply by passing a 8 bit binary value. In this game I had to set LEDs HIGH which two of them are always near together. Hence there are 8 bits, we need to get all combinations that fulfill our requirement. Generally there are 256 (2^8) possibilities and going through them is painful. So I came with a simple solution as show below.
+
+![Method 1](https://github.com/I2NhbmloZWxweW91/Arduino-Code-Snippets/blob/master/img/method1.PNG)
 
 
 If we pass decimal 192 to `setRow` function instead of a binary value, we can see first and second LEDs set to HIGH hence 192(base10) = 11000000(base2). (means that we can pass decimal values too). However we need to generate them randomly. I did it using 
